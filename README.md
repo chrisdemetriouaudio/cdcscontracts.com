@@ -48,3 +48,7 @@ No secrets are kept in this repo. Keys and the owner's location are private sett
 ## How this was built
 
 I design the solution and direct AI coding tools to build it. I test it, and nothing ships until I sign it off.
+
+## Licence
+
+Shared for viewing. © 2026 Chris Demetriou. All rights reserved. You're welcome to read the code. Please ask before you reuse it.
